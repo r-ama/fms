@@ -1,8 +1,11 @@
 # fms
-Decoder Fleet management system
-Project Highlights
+Development of an FMS Standard-Based Frame Decoding Library
 
+Repository Description
+
+An embedded C implementation of a Fleet Management System (FMS) decoder using SocketCAN and the SAE J1939 Transport Protocol (TP.BAM). The project receives CAN messages, reconstructs multi-packet frames, validates protocol compliance, and decodes vehicle information including driver identification, vehicle identification, tell-tale indicators, and other FMS services.
 Driver Identification Decoder
+<img width="931" height="512" alt="image" src="https://github.com/user-attachments/assets/e3209285-7236-4a85-a125-84dd24e7d9ed" />
 
 The Driver Identification module decodes the FMS Driver Identification service and extracts one or two driver identifiers from the received payload.
 
@@ -21,8 +24,7 @@ Sequence number verification
 Packet validation
 Source address verification
 Application Layer
-Driver Identification decoding
-Vehicle Identification decoding
+Driver/Vehicle Identification decoding
 Tell-Tale decoding
 Vehicle speed decoding
 Odometer decoding
@@ -36,7 +38,39 @@ Error reporting
 Invalid frame rejection
 Memory-safe buffer management
 Technical Skills Demonstrated
-
+CAN Bus
+    │
+    ▼
+SocketCAN
+    │
+    ▼
+Frame Reception
+    │
+    ▼
+Message Identification
+    │
+    ├──────────────┐
+    │              │
+Single Frame   TP.BAM Message
+ Decoder          │
+                  ▼
+      Packet Reassembly
+                  ▼
+      Protocol Validation
+                  ▼
+          FMS Decoder
+                  ▼
+ ┌──────────────────────────────────┐
+ │ Driver Identification            │
+ │ Vehicle Identification           │
+ │ Tell-Tale                        │
+ │ Vehicle Speed                    │
+ │ Odometer                         │
+ │ Door Status                      │
+ └──────────────────────────────────┘
+                  │
+                  ▼
+         Decoded Vehicle Data
 This repository showcases experience in:
 
 Embedded C
