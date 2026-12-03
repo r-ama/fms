@@ -38,6 +38,9 @@ Error reporting
 Invalid frame rejection
 Memory-safe buffer management
 Technical Skills Demonstrated
+
+<img width="777" height="312" alt="image" src="https://github.com/user-attachments/assets/4333fc61-711a-4927-88f7-d9f83b1990b0" />
+
 CAN Bus
     │
     ▼
@@ -90,3 +93,6 @@ Memory manipulation (memcpy, memcmp, memset, memchr)
 Protocol validation
 Defensive programming
 Real-time embedded software development
+
+<img width="822" height="580" alt="image" src="https://github.com/user-attachments/assets/07971e5a-7887-4667-8f1b-828792426367" />
+
